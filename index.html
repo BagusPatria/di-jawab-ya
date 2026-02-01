@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pertanyaan Penting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="heartCanvas"></canvas>
+
+    <div id="login-box" class="container">
+        <h2>Masukkan Nama Kamu</h2>
+        <input type="text" id="username" placeholder="Nama Sayang...">
+        <button onclick="login()">Masuk</button>
+    </div>
+
+    <div id="question-box" class="container" style="display:none;">
+        <h1 id="greeting"></h1>
+        <p>Apakah kamu menyayangi aku?</p>
+        <div class="btn-group">
+            <button id="btn-sayang" onclick="answer()">Sangat Sayang</button>
+            <button id="btn-tidak">Tidak</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
